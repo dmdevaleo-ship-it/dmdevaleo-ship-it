@@ -24,4 +24,4 @@ and meeting SLAs. Now I'm bringing that problem-solving experience to DevOps.
 - [LinkedIn](https://www.linkedin.com/in/deva-leeo-0360391b9/)
 - dmdevaleo@gmail.com
 
-📍 Tamil Nadu, India. Open to relocating to Chennai or Bangalore.
+📍 Nagercoil, India. Open to relocating to Chennai or Bangalore.
