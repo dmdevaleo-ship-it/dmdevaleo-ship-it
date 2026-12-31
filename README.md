@@ -25,6 +25,3 @@ and meeting SLAs. Now I'm bringing that problem-solving experience to DevOps.
 - dmdevaleo@gmail.com
 
 📍 Tamil Nadu, India. Open to relocating to Chennai or Bangalore.
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
